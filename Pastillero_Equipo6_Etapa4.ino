@@ -13,8 +13,8 @@ struct ResultadoGiro {
 };
 
 //  Wi-Fi y API 
-const char* WIFI_SSID = "INFINITUM4EB1";
-const char* WIFI_PASS = "n7vUCup7my";
+const char* WIFI_SSID = "";
+const char* WIFI_PASS = "";
 const String API_URL  = "http://192.168.1.99:3000/iot/api";
 const unsigned long INTERVALO_COMANDO = 5000;            // [CAMBIO] antes se llamaba INTERVALO_GET (mismo valor, 5 s)
 const unsigned long INTERVALO_LECTURA = 30UL * 60000;    // [NUEVO] manda temperatura y humedad cada 30 min
